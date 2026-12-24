@@ -1,0 +1,8 @@
+.book-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-details p {
+    line-height: 1.5;
+}

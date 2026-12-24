@@ -1,0 +1,55 @@
+:root{
+  /* --background: #201520; */
+  --background-gradient: linear-gradient(to top,#0B132B, #1C2541);
+  --text-color: white;
+  --button-color: #2563eb;
+  --border-color: #ddd;
+  --error-color: #dc2626;
+  /* --header-background: #402540; */
+  --header-background: #3A506B;
+}
+
+* {
+  margin: 0;
+  color: var(--text-color);
+}
+
+html{
+  height: 100vh;
+}
+
+body{
+  background-image: var(--background-gradient);
+  height: 100%;
+  overflow: hidden;
+}
+
+#app{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+input {
+    flex: 1;
+    min-width: 25px;
+    color: black;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: var(--button-color);
+    color: white;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

@@ -1,0 +1,24 @@
+.scanner-container {
+    margin: 30px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.error {
+    color: var(--error-color);
+    margin-top: 15px;
+}
+
+.reset-button {
+    margin-top: 20px;
+}
+
+@media (max-width: 500px) {
+    .book-card {
+        flex-direction: column;
+    }
+
+    .book-cover {
+        width: 110px;
+    }
+}
